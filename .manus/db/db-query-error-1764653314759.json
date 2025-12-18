@@ -1,0 +1,8 @@
+{
+  "query": "SELECT r.*, m.name as municipality_name FROM representatives r LEFT JOIN municipalities m ON r.municipalityId = m.id WHERE r.type = 'city_council' LIMIT 20",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT r.*, m.name as municipality_name FROM representatives r LEFT JOIN municipalities m ON r.municipalityId = m.id WHERE r.type = 'city_council' LIMIT 20",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'r.municipalityid' in 'on clause'"
+  ]
+}

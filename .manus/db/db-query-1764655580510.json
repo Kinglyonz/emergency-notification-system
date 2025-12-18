@@ -1,0 +1,14 @@
+{
+  "query": "SELECT COUNT(*) as total, GROUP_CONCAT(DISTINCT city) as cities FROM schools",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT COUNT(*) as total, GROUP_CONCAT(DISTINCT city) as cities FROM schools",
+  "rows": [
+    {
+      "total": "39",
+      "cities": "Largo,Bladensburg,Bowie,Capitol Heights,Springdale,Temple Hills,Upper Marlboro,Lanham,Greenbelt,Fort Washington,Brandywine,Beltsville,Hyattsville,Laurel,Oxon Hill,Riverdale,Forestville,Clinton,Adelphi"
+    }
+  ],
+  "messages": [],
+  "stdout": "total\tcities\n39\tLargo,Bladensburg,Bowie,Capitol Heights,Springdale,Temple Hills,Upper Marlboro,Lanham,Greenbelt,Fort Washington,Brandywine,Beltsville,Hyattsville,Laurel,Oxon Hill,Riverdale,Forestville,Clinton,Adelphi\n",
+  "stderr": "",
+  "execution_time_ms": 60
+}

@@ -1,0 +1,130 @@
+{
+  "query": "SELECT id, name, city, municipality_id FROM schools LIMIT 20",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT id, name, city, municipality_id FROM schools LIMIT 20",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Academy for Health Sciences at PGCC",
+      "city": "Largo",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "2",
+      "name": "Bladensburg High School",
+      "city": "Bladensburg",
+      "municipality_id": "2"
+    },
+    {
+      "id": "3",
+      "name": "Bowie High School",
+      "city": "Bowie",
+      "municipality_id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Central High School",
+      "city": "Capitol Heights",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "5",
+      "name": "Charles Herbert Flowers High School",
+      "city": "Springdale",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "6",
+      "name": "Crossland High School",
+      "city": "Temple Hills",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "7",
+      "name": "Dr. Henry A. Wise, Jr. High School",
+      "city": "Upper Marlboro",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "8",
+      "name": "DuVal High School",
+      "city": "Lanham",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "9",
+      "name": "Eleanor Roosevelt High School",
+      "city": "Greenbelt",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "10",
+      "name": "Fairmont Heights High School",
+      "city": "Capitol Heights",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "11",
+      "name": "Frederick Douglass High School",
+      "city": "Upper Marlboro",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "12",
+      "name": "Friendly High School",
+      "city": "Fort Washington",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "13",
+      "name": "Gwynn Park High School",
+      "city": "Brandywine",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "14",
+      "name": "High Point High School",
+      "city": "Beltsville",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "15",
+      "name": "International High School - Langley Park",
+      "city": "Hyattsville",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "16",
+      "name": "International High School - Largo",
+      "city": "Largo",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "17",
+      "name": "Largo High School",
+      "city": "Upper Marlboro",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "18",
+      "name": "Laurel High School",
+      "city": "Laurel",
+      "municipality_id": "19"
+    },
+    {
+      "id": "19",
+      "name": "Northwestern High School",
+      "city": "Hyattsville",
+      "municipality_id": "NULL"
+    },
+    {
+      "id": "20",
+      "name": "Oxon Hill High School",
+      "city": "Oxon Hill",
+      "municipality_id": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcity\tmunicipality_id\n1\tAcademy for Health Sciences at PGCC\tLargo\tNULL\n2\tBladensburg High School\tBladensburg\t2\n3\tBowie High School\tBowie\t3\n4\tCentral High School\tCapitol Heights\tNULL\n5\tCharles Herbert Flowers High School\tSpringdale\tNULL\n6\tCrossland High School\tTemple Hills\tNULL\n7\tDr. Henry A. Wise, Jr. High School\tUpper Marlboro\tNULL\n8\tDuVal High School\tLanham\tNULL\n9\tEleanor Roosevelt High School\tGreenbelt\tNULL\n10\tFairmont Heights High School\tCapitol Heights\tNULL\n11\tFrederick Douglass High School\tUpper Marlboro\tNULL\n12\tFriendly High School\tFort Washington\tNULL\n13\tGwynn Park High School\tBrandywine\tNULL\n14\tHigh Point High School\tBeltsville\tNULL\n15\tInternational High School - Langley Park\tHyattsville\tNULL\n16\tInternational High School - Largo\tLargo\tNULL\n17\tLargo High School\tUpper Marlboro\tNULL\n18\tLaurel High School\tLaurel\t19\n19\tNorthwestern High School\tHyattsville\tNULL\n20\tOxon Hill High School\tOxon Hill\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 92
+}

@@ -1,0 +1,20 @@
+{
+  "query": "SELECT id, name, city FROM schools WHERE name LIKE '%Benjamin Tasker%' OR name LIKE '%Tasker%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT id, name, city FROM schools WHERE name LIKE '%Benjamin Tasker%' OR name LIKE '%Tasker%';",
+  "rows": [
+    {
+      "id": "30119",
+      "name": "Benjamin Tasker Middle",
+      "city": "Collington Road"
+    },
+    {
+      "id": "30235",
+      "name": "Benjamin Tasker Middle",
+      "city": "Bowie"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcity\n30119\tBenjamin Tasker Middle\tCollington Road\n30235\tBenjamin Tasker Middle\tBowie\n",
+  "stderr": "",
+  "execution_time_ms": 62
+}

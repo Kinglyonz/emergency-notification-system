@@ -1,0 +1,80 @@
+{
+  "query": "SELECT * FROM municipalities LIMIT 10",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT * FROM municipalities LIMIT 10",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Berwyn Heights",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:30",
+      "updatedAt": "2025-12-01 23:58:30"
+    },
+    {
+      "id": "2",
+      "name": "Bladensburg",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:30",
+      "updatedAt": "2025-12-01 23:58:30"
+    },
+    {
+      "id": "3",
+      "name": "Bowie",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:30",
+      "updatedAt": "2025-12-01 23:58:30"
+    },
+    {
+      "id": "4",
+      "name": "Brentwood",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:30",
+      "updatedAt": "2025-12-01 23:58:30"
+    },
+    {
+      "id": "5",
+      "name": "Capitol Heights",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:30",
+      "updatedAt": "2025-12-01 23:58:30"
+    },
+    {
+      "id": "6",
+      "name": "Cheverly",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:31",
+      "updatedAt": "2025-12-01 23:58:31"
+    },
+    {
+      "id": "7",
+      "name": "College Park",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:31",
+      "updatedAt": "2025-12-01 23:58:31"
+    },
+    {
+      "id": "8",
+      "name": "Colmar Manor",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:31",
+      "updatedAt": "2025-12-01 23:58:31"
+    },
+    {
+      "id": "9",
+      "name": "Cottage City",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:31",
+      "updatedAt": "2025-12-01 23:58:31"
+    },
+    {
+      "id": "10",
+      "name": "District Heights",
+      "municipality_type": "city",
+      "createdAt": "2025-12-01 23:58:31",
+      "updatedAt": "2025-12-01 23:58:31"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tmunicipality_type\tcreatedAt\tupdatedAt\n1\tBerwyn Heights\tcity\t2025-12-01 23:58:30\t2025-12-01 23:58:30\n2\tBladensburg\tcity\t2025-12-01 23:58:30\t2025-12-01 23:58:30\n3\tBowie\tcity\t2025-12-01 23:58:30\t2025-12-01 23:58:30\n4\tBrentwood\tcity\t2025-12-01 23:58:30\t2025-12-01 23:58:30\n5\tCapitol Heights\tcity\t2025-12-01 23:58:30\t2025-12-01 23:58:30\n6\tCheverly\tcity\t2025-12-01 23:58:31\t2025-12-01 23:58:31\n7\tCollege Park\tcity\t2025-12-01 23:58:31\t2025-12-01 23:58:31\n8\tColmar Manor\tcity\t2025-12-01 23:58:31\t2025-12-01 23:58:31\n9\tCottage City\tcity\t2025-12-01 23:58:31\t2025-12-01 23:58:31\n10\tDistrict Heights\tcity\t2025-12-01 23:58:31\t2025-12-01 23:58:31\n",
+  "stderr": "",
+  "execution_time_ms": 88
+}

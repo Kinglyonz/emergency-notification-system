@@ -1,0 +1,27 @@
+{
+  "query": "SHOW CREATE TABLE schools;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SHOW CREATE TABLE schools;",
+  "rows": [
+    {
+      "Table": "schools",
+      "Create Table": "CREATE TABLE `schools` ("
+    }
+  ],
+  "messages": [
+    "  `id` int(11) NOT NULL AUTO_INCREMENT,",
+    "  `name` varchar(255) NOT NULL,",
+    "  `school_type` enum('elementary','middle','high','academy','charter','specialty') NOT NULL,",
+    "  `address` text DEFAULT NULL,",
+    "  `city` varchar(100) DEFAULT NULL,",
+    "  `zip_code` varchar(10) DEFAULT NULL,",
+    "  `legislative_district_id` int(11) DEFAULT NULL,",
+    "  `municipality_id` int(11) DEFAULT NULL,",
+    "  `createdAt` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,",
+    "  `updatedAt` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,",
+    "  PRIMARY KEY (`id`) /*T![clustered_index] CLUSTERED */",
+    ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=60001"
+  ],
+  "stdout": "Table\tCreate Table\nschools\tCREATE TABLE `schools` (\n  `id` int(11) NOT NULL AUTO_INCREMENT,\n  `name` varchar(255) NOT NULL,\n  `school_type` enum('elementary','middle','high','academy','charter','specialty') NOT NULL,\n  `address` text DEFAULT NULL,\n  `city` varchar(100) DEFAULT NULL,\n  `zip_code` varchar(10) DEFAULT NULL,\n  `legislative_district_id` int(11) DEFAULT NULL,\n  `municipality_id` int(11) DEFAULT NULL,\n  `createdAt` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  `updatedAt` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,\n  PRIMARY KEY (`id`) /*T![clustered_index] CLUSTERED */\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=60001\n",
+  "stderr": "",
+  "execution_time_ms": 72
+}

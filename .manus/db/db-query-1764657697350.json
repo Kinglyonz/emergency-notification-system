@@ -1,0 +1,50 @@
+{
+  "query": "SELECT name, school_type FROM schools WHERE name LIKE '%Community College%' OR name LIKE '%Academy%' ORDER BY name LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT name, school_type FROM schools WHERE name LIKE '%Community College%' OR name LIKE '%Academy%' ORDER BY name LIMIT 10;",
+  "rows": [
+    {
+      "name": "Academy of Health Sciences at Prince George's Community College",
+      "school_type": "high"
+    },
+    {
+      "name": "Accokeek Academy",
+      "school_type": "academy"
+    },
+    {
+      "name": "Andrew Jackson Academy",
+      "school_type": "academy"
+    },
+    {
+      "name": "Beltsville Academy",
+      "school_type": "academy"
+    },
+    {
+      "name": "CMIT Academy North - Elementary Public Charter",
+      "school_type": "charter"
+    },
+    {
+      "name": "CMIT Academy North - High Public Charter",
+      "school_type": "high"
+    },
+    {
+      "name": "CMIT Academy North - Middle Public Charter",
+      "school_type": "middle"
+    },
+    {
+      "name": "CMIT Academy South - Elementary Public Charter",
+      "school_type": "charter"
+    },
+    {
+      "name": "CMIT Academy South - High Public Charter",
+      "school_type": "high"
+    },
+    {
+      "name": "CMIT Academy South - Middle Public Charter",
+      "school_type": "high"
+    }
+  ],
+  "messages": [],
+  "stdout": "name\tschool_type\nAcademy of Health Sciences at Prince George's Community College\thigh\nAccokeek Academy\tacademy\nAndrew Jackson Academy\tacademy\nBeltsville Academy\tacademy\nCMIT Academy North - Elementary Public Charter\tcharter\nCMIT Academy North - High Public Charter\thigh\nCMIT Academy North - Middle Public Charter\tmiddle\nCMIT Academy South - Elementary Public Charter\tcharter\nCMIT Academy South - High Public Charter\thigh\nCMIT Academy South - Middle Public Charter\thigh\n",
+  "stderr": "",
+  "execution_time_ms": 53
+}

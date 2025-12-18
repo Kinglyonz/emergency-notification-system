@@ -1,0 +1,35 @@
+{
+  "query": "SELECT id, name, city FROM schools WHERE name LIKE '%Oxon Hill%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT id, name, city FROM schools WHERE name LIKE '%Oxon Hill%';",
+  "rows": [
+    {
+      "id": "30187",
+      "name": "Oxon Hill Elementary",
+      "city": "Livingston Road"
+    },
+    {
+      "id": "30188",
+      "name": "Oxon Hill High",
+      "city": "Leyte Drive"
+    },
+    {
+      "id": "30370",
+      "name": "Oxon Hill Elementary",
+      "city": "Oxon Hill"
+    },
+    {
+      "id": "30371",
+      "name": "Oxon Hill High",
+      "city": "Oxon Hill"
+    },
+    {
+      "id": "30372",
+      "name": "Oxon Hill Middle",
+      "city": "Fort Washington"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcity\n30187\tOxon Hill Elementary\tLivingston Road\n30188\tOxon Hill High\tLeyte Drive\n30370\tOxon Hill Elementary\tOxon Hill\n30371\tOxon Hill High\tOxon Hill\n30372\tOxon Hill Middle\tFort Washington\n",
+  "stderr": "",
+  "execution_time_ms": 56
+}

@@ -1,0 +1,90 @@
+{
+  "query": "SELECT name, COUNT(*) as count FROM schools GROUP BY name HAVING count > 1 ORDER BY count DESC, name LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT name, COUNT(*) as count FROM schools GROUP BY name HAVING count > 1 ORDER BY count DESC, name LIMIT 20;",
+  "rows": [
+    {
+      "name": "Academy of Health Sciences at Prince George's Community College",
+      "count": "2"
+    },
+    {
+      "name": "Accokeek Academy",
+      "count": "2"
+    },
+    {
+      "name": "Adelphi Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Ardmore Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Baden Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Barnaby Manor Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Beacon Heights Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Beltsville Academy",
+      "count": "2"
+    },
+    {
+      "name": "Benjamin Foulois Creative and Performing Arts K-8",
+      "count": "2"
+    },
+    {
+      "name": "Benjamin Tasker Middle",
+      "count": "2"
+    },
+    {
+      "name": "Bond Mill Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Bowie High",
+      "count": "2"
+    },
+    {
+      "name": "Brandywine Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Buck Lodge Middle",
+      "count": "2"
+    },
+    {
+      "name": "CMIT Academy North - Elementary Public Charter",
+      "count": "2"
+    },
+    {
+      "name": "CMIT Academy North - High Public Charter",
+      "count": "2"
+    },
+    {
+      "name": "CMIT Academy North - Middle Public Charter",
+      "count": "2"
+    },
+    {
+      "name": "Calverton Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Catherine T. Reed Elementary",
+      "count": "2"
+    },
+    {
+      "name": "Chapel Forge Early Childhood Center",
+      "count": "2"
+    }
+  ],
+  "messages": [],
+  "stdout": "name\tcount\nAcademy of Health Sciences at Prince George's Community College\t2\nAccokeek Academy\t2\nAdelphi Elementary\t2\nArdmore Elementary\t2\nBaden Elementary\t2\nBarnaby Manor Elementary\t2\nBeacon Heights Elementary\t2\nBeltsville Academy\t2\nBenjamin Foulois Creative and Performing Arts K-8\t2\nBenjamin Tasker Middle\t2\nBond Mill Elementary\t2\nBowie High\t2\nBrandywine Elementary\t2\nBuck Lodge Middle\t2\nCMIT Academy North - Elementary Public Charter\t2\nCMIT Academy North - High Public Charter\t2\nCMIT Academy North - Middle Public Charter\t2\nCalverton Elementary\t2\nCatherine T. Reed Elementary\t2\nChapel Forge Early Childhood Center\t2\n",
+  "stderr": "",
+  "execution_time_ms": 58
+}

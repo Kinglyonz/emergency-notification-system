@@ -1,0 +1,101 @@
+{
+  "query": "\nSELECT \n  r.name, \n  r.type, \n  r.email,\n  r.phone,\n  CASE WHEN r.municipality_id IS NOT NULL THEN 'Municipal' ELSE 'State' END as level\nFROM schools s\nLEFT JOIN legislative_districts ld ON s.legislative_district_id = ld.id\nLEFT JOIN representatives r ON (r.legislative_district_id = ld.id OR r.municipality_id = s.municipality_id)\nWHERE s.name = 'Benjamin Tasker Middle School'\nORDER BY level, r.type, r.name\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute \nSELECT \n  r.name, \n  r.type, \n  r.email,\n  r.phone,\n  CASE WHEN r.municipality_id IS NOT NULL THEN 'Municipal' ELSE 'State' END as level\nFROM schools s\nLEFT JOIN legislative_districts ld ON s.legislative_district_id = ld.id\nLEFT JOIN representatives r ON (r.legislative_district_id = ld.id OR r.municipality_id = s.municipality_id)\nWHERE s.name = 'Benjamin Tasker Middle School'\nORDER BY level, r.type, r.name\n",
+  "rows": [
+    {
+      "name": "Bowie City Council",
+      "type": "city_council",
+      "email": "citycouncil@cityofbowie.org",
+      "phone": "301-809-3001",
+      "level": "Municipal"
+    },
+    {
+      "name": "Clinton Truesdale, Sr.",
+      "type": "city_council",
+      "email": "ctruesdale@cityofbowie.org",
+      "phone": "301-809-3029",
+      "level": "Municipal"
+    },
+    {
+      "name": "Dennis Brady",
+      "type": "city_council",
+      "email": "dbrady@cityofbowie.org",
+      "phone": "301-809-3029",
+      "level": "Municipal"
+    },
+    {
+      "name": "Dufour Woolfley",
+      "type": "city_council",
+      "email": "dwoolfley@cityofbowie.org",
+      "phone": "301-809-3029",
+      "level": "Municipal"
+    },
+    {
+      "name": "Michael Estève",
+      "type": "city_council",
+      "email": "mesteve@cityofbowie.org",
+      "phone": "301-809-3029",
+      "level": "Municipal"
+    },
+    {
+      "name": "Roxy Ndebumadu",
+      "type": "city_council",
+      "email": "rndebumadu@cityofbowie.org",
+      "phone": "301-809-3029",
+      "level": "Municipal"
+    },
+    {
+      "name": "Wanda Rogers",
+      "type": "city_council",
+      "email": "wrogers@cityofbowie.org",
+      "phone": "301-809-3029",
+      "level": "Municipal"
+    },
+    {
+      "name": "Timothy J. Adams",
+      "type": "mayor",
+      "email": "tadams@cityofbowie.org",
+      "phone": "301-809-3001",
+      "level": "Municipal"
+    },
+    {
+      "name": "Adrian Boafo",
+      "type": "state_delegate",
+      "email": "adrian.boafo@house.maryland.gov",
+      "phone": "410-841-3101",
+      "level": "State"
+    },
+    {
+      "name": "Kym Taylor",
+      "type": "state_delegate",
+      "email": "kym.taylor@house.maryland.gov",
+      "phone": "410-841-3331",
+      "level": "State"
+    },
+    {
+      "name": "Marvin E. Holmes, Jr.",
+      "type": "state_delegate",
+      "email": "marvin.holmes@house.maryland.gov",
+      "phone": "410-841-3310",
+      "level": "State"
+    },
+    {
+      "name": "Cheryl Kagan",
+      "type": "state_senator",
+      "email": "cheryl.kagan@senate.state.md.us",
+      "phone": "410-841-3134",
+      "level": "State"
+    },
+    {
+      "name": "Ronald L. Watson",
+      "type": "state_senator",
+      "email": "ron.watson@senate.maryland.gov",
+      "phone": "410-841-3631",
+      "level": "State"
+    }
+  ],
+  "messages": [],
+  "stdout": "name\ttype\temail\tphone\tlevel\nBowie City Council\tcity_council\tcitycouncil@cityofbowie.org\t301-809-3001\tMunicipal\nClinton Truesdale, Sr.\tcity_council\tctruesdale@cityofbowie.org\t301-809-3029\tMunicipal\nDennis Brady\tcity_council\tdbrady@cityofbowie.org\t301-809-3029\tMunicipal\nDufour Woolfley\tcity_council\tdwoolfley@cityofbowie.org\t301-809-3029\tMunicipal\nMichael Estève\tcity_council\tmesteve@cityofbowie.org\t301-809-3029\tMunicipal\nRoxy Ndebumadu\tcity_council\trndebumadu@cityofbowie.org\t301-809-3029\tMunicipal\nWanda Rogers\tcity_council\twrogers@cityofbowie.org\t301-809-3029\tMunicipal\nTimothy J. Adams\tmayor\ttadams@cityofbowie.org\t301-809-3001\tMunicipal\nAdrian Boafo\tstate_delegate\tadrian.boafo@house.maryland.gov\t410-841-3101\tState\nKym Taylor\tstate_delegate\tkym.taylor@house.maryland.gov\t410-841-3331\tState\nMarvin E. Holmes, Jr.\tstate_delegate\tmarvin.holmes@house.maryland.gov\t410-841-3310\tState\nCheryl Kagan\tstate_senator\tcheryl.kagan@senate.state.md.us\t410-841-3134\tState\nRonald L. Watson\tstate_senator\tron.watson@senate.maryland.gov\t410-841-3631\tState\n",
+  "stderr": "",
+  "execution_time_ms": 75
+}

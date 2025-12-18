@@ -1,0 +1,34 @@
+{
+  "query": "SELECT school_type, COUNT(*) as count FROM schools GROUP BY school_type ORDER BY count DESC;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT school_type, COUNT(*) as count FROM schools GROUP BY school_type ORDER BY count DESC;",
+  "rows": [
+    {
+      "school_type": "elementary",
+      "count": "169"
+    },
+    {
+      "school_type": "high",
+      "count": "55"
+    },
+    {
+      "school_type": "middle",
+      "count": "44"
+    },
+    {
+      "school_type": "specialty",
+      "count": "29"
+    },
+    {
+      "school_type": "charter",
+      "count": "11"
+    },
+    {
+      "school_type": "academy",
+      "count": "8"
+    }
+  ],
+  "messages": [],
+  "stdout": "school_type\tcount\nelementary\t169\nhigh\t55\nmiddle\t44\nspecialty\t29\ncharter\t11\nacademy\t8\n",
+  "stderr": "",
+  "execution_time_ms": 66
+}

@@ -1,0 +1,160 @@
+{
+  "query": "SELECT DISTINCT city FROM schools ORDER BY city LIMIT 50;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT DISTINCT city FROM schools ORDER BY city LIMIT 50;",
+  "rows": [
+    {
+      "city": "25th Avenue"
+    },
+    {
+      "city": "64th Avenue"
+    },
+    {
+      "city": "82nd Avenue"
+    },
+    {
+      "city": "97th Avenue"
+    },
+    {
+      "city": "AAFB"
+    },
+    {
+      "city": "Accokeek"
+    },
+    {
+      "city": "Adelphi"
+    },
+    {
+      "city": "Ammendale Road"
+    },
+    {
+      "city": "Annapolis Road"
+    },
+    {
+      "city": "Aquasco Road"
+    },
+    {
+      "city": "Ardwick-Ardmore Road"
+    },
+    {
+      "city": "Baden-Westwood Road"
+    },
+    {
+      "city": "Barker Place"
+    },
+    {
+      "city": "Baxter Drive"
+    },
+    {
+      "city": "Beauford Road"
+    },
+    {
+      "city": "Beltsville"
+    },
+    {
+      "city": "Beltsville Road"
+    },
+    {
+      "city": "Berry Road"
+    },
+    {
+      "city": "Berwyn Heights"
+    },
+    {
+      "city": "Bladensburg"
+    },
+    {
+      "city": "Bowie"
+    },
+    {
+      "city": "Boydell Avenue"
+    },
+    {
+      "city": "Brandywine"
+    },
+    {
+      "city": "Brandywine Road"
+    },
+    {
+      "city": "Breezewood Drive"
+    },
+    {
+      "city": "Briarwood Drive"
+    },
+    {
+      "city": "Brightseat Road"
+    },
+    {
+      "city": "Brooks Drive"
+    },
+    {
+      "city": "Buck Lodge Road"
+    },
+    {
+      "city": "Capitol Heights"
+    },
+    {
+      "city": "Carters Lane"
+    },
+    {
+      "city": "Chelmont Lane"
+    },
+    {
+      "city": "Cheltenham"
+    },
+    {
+      "city": "Cherry Hill Road"
+    },
+    {
+      "city": "Cherry Lane"
+    },
+    {
+      "city": "Cheverly"
+    },
+    {
+      "city": "Chevy Chase Drive"
+    },
+    {
+      "city": "Church Road"
+    },
+    {
+      "city": "Church Street"
+    },
+    {
+      "city": "Clinton"
+    },
+    {
+      "city": "College Park"
+    },
+    {
+      "city": "Collington Road"
+    },
+    {
+      "city": "Columbia Park Road"
+    },
+    {
+      "city": "Comanche Drive"
+    },
+    {
+      "city": "Danby Avenue"
+    },
+    {
+      "city": "Dianna Drive"
+    },
+    {
+      "city": "District Heights"
+    },
+    {
+      "city": "Dorset Road"
+    },
+    {
+      "city": "Dyson Road"
+    },
+    {
+      "city": "Edmonston Road"
+    }
+  ],
+  "messages": [],
+  "stdout": "city\n25th Avenue\n64th Avenue\n82nd Avenue\n97th Avenue\nAAFB\nAccokeek\nAdelphi\nAmmendale Road\nAnnapolis Road\nAquasco Road\nArdwick-Ardmore Road\nBaden-Westwood Road\nBarker Place\nBaxter Drive\nBeauford Road\nBeltsville\nBeltsville Road\nBerry Road\nBerwyn Heights\nBladensburg\nBowie\nBoydell Avenue\nBrandywine\nBrandywine Road\nBreezewood Drive\nBriarwood Drive\nBrightseat Road\nBrooks Drive\nBuck Lodge Road\nCapitol Heights\nCarters Lane\nChelmont Lane\nCheltenham\nCherry Hill Road\nCherry Lane\nCheverly\nChevy Chase Drive\nChurch Road\nChurch Street\nClinton\nCollege Park\nCollington Road\nColumbia Park Road\nComanche Drive\nDanby Avenue\nDianna Drive\nDistrict Heights\nDorset Road\nDyson Road\nEdmonston Road\n",
+  "stderr": "",
+  "execution_time_ms": 64
+}

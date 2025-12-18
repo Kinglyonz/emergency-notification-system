@@ -1,0 +1,30 @@
+{
+  "query": "SELECT s.name, s.city, m.name as municipality FROM schools s LEFT JOIN municipalities m ON s.municipality_id = m.id WHERE s.name LIKE '%Bowie%' OR s.name LIKE '%Benjamin%' LIMIT 10",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT s.name, s.city, m.name as municipality FROM schools s LEFT JOIN municipalities m ON s.municipality_id = m.id WHERE s.name LIKE '%Bowie%' OR s.name LIKE '%Benjamin%' LIMIT 10",
+  "rows": [
+    {
+      "name": "Bowie Elementary School",
+      "city": "Bowie",
+      "municipality": "Bowie"
+    },
+    {
+      "name": "Bowie High School",
+      "city": "Bowie",
+      "municipality": "Bowie"
+    },
+    {
+      "name": "Benjamin Stoddert Middle School",
+      "city": "Temple Hills",
+      "municipality": "NULL"
+    },
+    {
+      "name": "Benjamin Tasker Middle School",
+      "city": "Bowie",
+      "municipality": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "name\tcity\tmunicipality\nBowie Elementary School\tBowie\tBowie\nBowie High School\tBowie\tBowie\nBenjamin Stoddert Middle School\tTemple Hills\tNULL\nBenjamin Tasker Middle School\tBowie\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 49
+}

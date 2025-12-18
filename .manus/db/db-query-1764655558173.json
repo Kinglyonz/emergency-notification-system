@@ -1,0 +1,250 @@
+{
+  "query": "SELECT id, name, city, address FROM schools ORDER BY name",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT id, name, city, address FROM schools ORDER BY name",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Academy for Health Sciences at PGCC",
+      "city": "Largo",
+      "address": "NULL"
+    },
+    {
+      "id": "33",
+      "name": "Adelphi Elementary School",
+      "city": "Adelphi",
+      "address": "NULL"
+    },
+    {
+      "id": "34",
+      "name": "Allenwood Elementary School",
+      "city": "Temple Hills",
+      "address": "NULL"
+    },
+    {
+      "id": "35",
+      "name": "Apple Grove Elementary School",
+      "city": "Bowie",
+      "address": "NULL"
+    },
+    {
+      "id": "25",
+      "name": "Benjamin Stoddert Middle School",
+      "city": "Temple Hills",
+      "address": "NULL"
+    },
+    {
+      "id": "26",
+      "name": "Benjamin Tasker Middle School",
+      "city": "Bowie",
+      "address": "NULL"
+    },
+    {
+      "id": "2",
+      "name": "Bladensburg High School",
+      "city": "Bladensburg",
+      "address": "NULL"
+    },
+    {
+      "id": "36",
+      "name": "Bowie Elementary School",
+      "city": "Bowie",
+      "address": "NULL"
+    },
+    {
+      "id": "3",
+      "name": "Bowie High School",
+      "city": "Bowie",
+      "address": "NULL"
+    },
+    {
+      "id": "27",
+      "name": "Buck Lodge Middle School",
+      "city": "Adelphi",
+      "address": "NULL"
+    },
+    {
+      "id": "4",
+      "name": "Central High School",
+      "city": "Capitol Heights",
+      "address": "NULL"
+    },
+    {
+      "id": "5",
+      "name": "Charles Herbert Flowers High School",
+      "city": "Springdale",
+      "address": "NULL"
+    },
+    {
+      "id": "6",
+      "name": "Crossland High School",
+      "city": "Temple Hills",
+      "address": "NULL"
+    },
+    {
+      "id": "7",
+      "name": "Dr. Henry A. Wise, Jr. High School",
+      "city": "Upper Marlboro",
+      "address": "NULL"
+    },
+    {
+      "id": "8",
+      "name": "DuVal High School",
+      "city": "Lanham",
+      "address": "NULL"
+    },
+    {
+      "id": "9",
+      "name": "Eleanor Roosevelt High School",
+      "city": "Greenbelt",
+      "address": "NULL"
+    },
+    {
+      "id": "10",
+      "name": "Fairmont Heights High School",
+      "city": "Capitol Heights",
+      "address": "NULL"
+    },
+    {
+      "id": "11",
+      "name": "Frederick Douglass High School",
+      "city": "Upper Marlboro",
+      "address": "NULL"
+    },
+    {
+      "id": "12",
+      "name": "Friendly High School",
+      "city": "Fort Washington",
+      "address": "NULL"
+    },
+    {
+      "id": "37",
+      "name": "Greenbelt Elementary School",
+      "city": "Greenbelt",
+      "address": "NULL"
+    },
+    {
+      "id": "28",
+      "name": "Greenbelt Middle School",
+      "city": "Greenbelt",
+      "address": "NULL"
+    },
+    {
+      "id": "13",
+      "name": "Gwynn Park High School",
+      "city": "Brandywine",
+      "address": "NULL"
+    },
+    {
+      "id": "29",
+      "name": "Gwynn Park Middle School",
+      "city": "Brandywine",
+      "address": "NULL"
+    },
+    {
+      "id": "14",
+      "name": "High Point High School",
+      "city": "Beltsville",
+      "address": "NULL"
+    },
+    {
+      "id": "38",
+      "name": "Hyattsville Elementary School",
+      "city": "Hyattsville",
+      "address": "NULL"
+    },
+    {
+      "id": "30",
+      "name": "Hyattsville Middle School",
+      "city": "Hyattsville",
+      "address": "NULL"
+    },
+    {
+      "id": "15",
+      "name": "International High School - Langley Park",
+      "city": "Hyattsville",
+      "address": "NULL"
+    },
+    {
+      "id": "16",
+      "name": "International High School - Largo",
+      "city": "Largo",
+      "address": "NULL"
+    },
+    {
+      "id": "17",
+      "name": "Largo High School",
+      "city": "Upper Marlboro",
+      "address": "NULL"
+    },
+    {
+      "id": "39",
+      "name": "Laurel Elementary School",
+      "city": "Laurel",
+      "address": "NULL"
+    },
+    {
+      "id": "18",
+      "name": "Laurel High School",
+      "city": "Laurel",
+      "address": "NULL"
+    },
+    {
+      "id": "31",
+      "name": "Martin Luther King Jr. Middle School",
+      "city": "Beltsville",
+      "address": "NULL"
+    },
+    {
+      "id": "19",
+      "name": "Northwestern High School",
+      "city": "Hyattsville",
+      "address": "NULL"
+    },
+    {
+      "id": "40",
+      "name": "Oxon Hill Elementary School",
+      "city": "Oxon Hill",
+      "address": "NULL"
+    },
+    {
+      "id": "20",
+      "name": "Oxon Hill High School",
+      "city": "Oxon Hill",
+      "address": "NULL"
+    },
+    {
+      "id": "32",
+      "name": "Oxon Hill Middle School",
+      "city": "Oxon Hill",
+      "address": "NULL"
+    },
+    {
+      "id": "21",
+      "name": "Parkdale High School",
+      "city": "Riverdale",
+      "address": "NULL"
+    },
+    {
+      "id": "22",
+      "name": "Potomac High School",
+      "city": "Oxon Hill",
+      "address": "NULL"
+    },
+    {
+      "id": "23",
+      "name": "Suitland High School",
+      "city": "Forestville",
+      "address": "NULL"
+    },
+    {
+      "id": "24",
+      "name": "Surrattsville High School",
+      "city": "Clinton",
+      "address": "NULL"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcity\taddress\n1\tAcademy for Health Sciences at PGCC\tLargo\tNULL\n33\tAdelphi Elementary School\tAdelphi\tNULL\n34\tAllenwood Elementary School\tTemple Hills\tNULL\n35\tApple Grove Elementary School\tBowie\tNULL\n25\tBenjamin Stoddert Middle School\tTemple Hills\tNULL\n26\tBenjamin Tasker Middle School\tBowie\tNULL\n2\tBladensburg High School\tBladensburg\tNULL\n36\tBowie Elementary School\tBowie\tNULL\n3\tBowie High School\tBowie\tNULL\n27\tBuck Lodge Middle School\tAdelphi\tNULL\n4\tCentral High School\tCapitol Heights\tNULL\n5\tCharles Herbert Flowers High School\tSpringdale\tNULL\n6\tCrossland High School\tTemple Hills\tNULL\n7\tDr. Henry A. Wise, Jr. High School\tUpper Marlboro\tNULL\n8\tDuVal High School\tLanham\tNULL\n9\tEleanor Roosevelt High School\tGreenbelt\tNULL\n10\tFairmont Heights High School\tCapitol Heights\tNULL\n11\tFrederick Douglass High School\tUpper Marlboro\tNULL\n12\tFriendly High School\tFort Washington\tNULL\n37\tGreenbelt Elementary School\tGreenbelt\tNULL\n28\tGreenbelt Middle School\tGreenbelt\tNULL\n13\tGwynn Park High School\tBrandywine\tNULL\n29\tGwynn Park Middle School\tBrandywine\tNULL\n14\tHigh Point High School\tBeltsville\tNULL\n38\tHyattsville Elementary School\tHyattsville\tNULL\n30\tHyattsville Middle School\tHyattsville\tNULL\n15\tInternational High School - Langley Park\tHyattsville\tNULL\n16\tInternational High School - Largo\tLargo\tNULL\n17\tLargo High School\tUpper Marlboro\tNULL\n39\tLaurel Elementary School\tLaurel\tNULL\n18\tLaurel High School\tLaurel\tNULL\n31\tMartin Luther King Jr. Middle School\tBeltsville\tNULL\n19\tNorthwestern High School\tHyattsville\tNULL\n40\tOxon Hill Elementary School\tOxon Hill\tNULL\n20\tOxon Hill High School\tOxon Hill\tNULL\n32\tOxon Hill Middle School\tOxon Hill\tNULL\n21\tParkdale High School\tRiverdale\tNULL\n22\tPotomac High School\tOxon Hill\tNULL\n23\tSuitland High School\tForestville\tNULL\n24\tSurrattsville High School\tClinton\tNULL\n",
+  "stderr": "",
+  "execution_time_ms": 119
+}

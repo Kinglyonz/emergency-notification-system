@@ -1,0 +1,133 @@
+{
+  "municipalities": [
+    { "name": "Berwyn Heights", "type": "town" },
+    { "name": "Bladensburg", "type": "city" },
+    { "name": "Bowie", "type": "city" },
+    { "name": "Brentwood", "type": "town" },
+    { "name": "Capitol Heights", "type": "city" },
+    { "name": "Cheverly", "type": "town" },
+    { "name": "College Park", "type": "city" },
+    { "name": "Colmar Manor", "type": "town" },
+    { "name": "Cottage City", "type": "town" },
+    { "name": "District Heights", "type": "city" },
+    { "name": "Eagle Harbor", "type": "town" },
+    { "name": "Edmonston", "type": "town" },
+    { "name": "Fairmount Heights", "type": "town" },
+    { "name": "Forest Heights", "type": "town" },
+    { "name": "Glenarden", "type": "city" },
+    { "name": "Greenbelt", "type": "city" },
+    { "name": "Hyattsville", "type": "city" },
+    { "name": "Landover Hills", "type": "town" },
+    { "name": "Laurel", "type": "city" },
+    { "name": "Morningside", "type": "town" },
+    { "name": "Mount Rainier", "type": "city" },
+    { "name": "New Carrollton", "type": "city" },
+    { "name": "North Brentwood", "type": "town" },
+    { "name": "Riverdale Park", "type": "town" },
+    { "name": "Seat Pleasant", "type": "city" },
+    { "name": "University Park", "type": "town" },
+    { "name": "Upper Marlboro", "type": "town" }
+  ],
+  "representatives": {
+    "Bowie": [
+      {
+        "name": "Tim Adams",
+        "email": "tadams@cityofbowie.org",
+        "phone": "301-809-3029",
+        "type": "mayor"
+      },
+      {
+        "name": "Dufour Woolfley",
+        "email": "dwoolfley@cityofbowie.org",
+        "phone": "301-809-3029",
+        "type": "city_council"
+      },
+      {
+        "name": "Dennis Brady",
+        "email": "dbrady@cityofbowie.org",
+        "phone": "301-809-3029",
+        "type": "city_council"
+      },
+      {
+        "name": "Wanda Rogers",
+        "email": "wrogers@cityofbowie.org",
+        "phone": "301-809-3029",
+        "type": "city_council"
+      },
+      {
+        "name": "Michael Estève",
+        "email": "mesteve@cityofbowie.org",
+        "phone": "301-809-3029",
+        "type": "city_council"
+      },
+      {
+        "name": "Clinton Truesdale, Sr.",
+        "email": "ctruesdale@cityofbowie.org",
+        "phone": "301-809-3029",
+        "type": "city_council"
+      },
+      {
+        "name": "Roxy Ndebumadu",
+        "email": "rndebumadu@cityofbowie.org",
+        "phone": "301-809-3029",
+        "type": "city_council"
+      }
+    ],
+    "College Park": [
+      {
+        "name": "S.M. Fazlul Kabir",
+        "email": "fkabir@collegeparkmd.gov",
+        "phone": "202-961-9599",
+        "type": "mayor"
+      },
+      {
+        "name": "Jacob T. Hernandez",
+        "email": "jhernandez@collegeparkmd.gov",
+        "phone": "202-868-1687",
+        "type": "city_council"
+      },
+      {
+        "name": "Alan Y. Hew",
+        "email": "ahew@collegeparkmd.gov",
+        "phone": "240-478-9752",
+        "type": "city_council"
+      },
+      {
+        "name": "Llatetra Brown Esters",
+        "email": "lbesters@collegeparkmd.gov",
+        "phone": "240-636-3584",
+        "type": "city_council"
+      },
+      {
+        "name": "Susan L. Whitney",
+        "email": "swhitney@collegeparkmd.gov",
+        "phone": "202-603-3634",
+        "type": "city_council"
+      },
+      {
+        "name": "John Rigg",
+        "email": "jrigg@collegeparkmd.gov",
+        "phone": "240-972-4236",
+        "type": "city_council"
+      },
+      {
+        "name": "Ray Ranker",
+        "email": "rranker@collegeparkmd.gov",
+        "phone": "202-815-8277",
+        "type": "city_council"
+      },
+      {
+        "name": "Denise C. Mitchell",
+        "email": "dmitchell@collegeparkmd.gov",
+        "phone": "301-852-8126",
+        "type": "city_council"
+      },
+      {
+        "name": "Maria E. Mackie",
+        "email": "mmackie@collegeparkmd.gov",
+        "phone": "202-993-0395",
+        "type": "city_council"
+      }
+    ]
+  }
+}

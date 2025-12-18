@@ -1,0 +1,40 @@
+{
+  "query": "SELECT name, city, legislative_district_id, municipality_id FROM schools WHERE city = 'Bowie' LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MaLWWEoNPShWGd.root --database n86aWCMf8swof93zEPQZFY --execute SELECT name, city, legislative_district_id, municipality_id FROM schools WHERE city = 'Bowie' LIMIT 5;",
+  "rows": [
+    {
+      "name": "Benjamin Tasker Middle",
+      "city": "Bowie",
+      "legislative_district_id": "3",
+      "municipality_id": "3"
+    },
+    {
+      "name": "Bowie High",
+      "city": "Bowie",
+      "legislative_district_id": "3",
+      "municipality_id": "3"
+    },
+    {
+      "name": "Chapel Forge Early Childhood Center",
+      "city": "Bowie",
+      "legislative_district_id": "3",
+      "municipality_id": "3"
+    },
+    {
+      "name": "Heather Hills Elementary",
+      "city": "Bowie",
+      "legislative_district_id": "3",
+      "municipality_id": "3"
+    },
+    {
+      "name": "High Bridge Elementary",
+      "city": "Bowie",
+      "legislative_district_id": "3",
+      "municipality_id": "3"
+    }
+  ],
+  "messages": [],
+  "stdout": "name\tcity\tlegislative_district_id\tmunicipality_id\nBenjamin Tasker Middle\tBowie\t3\t3\nBowie High\tBowie\t3\t3\nChapel Forge Early Childhood Center\tBowie\t3\t3\nHeather Hills Elementary\tBowie\t3\t3\nHigh Bridge Elementary\tBowie\t3\t3\n",
+  "stderr": "",
+  "execution_time_ms": 56
+}
